@@ -2,7 +2,11 @@ import React, { useEffect, useId, useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'motion/react';
 import { Menu, X, Send, Film } from 'lucide-react';
 import { NavigationItem } from '../types/portfolio';
-import { getFocusTrapTargetIndex, getHeaderTranslateY } from '../lib/portfolioUi';
+import {
+  getFocusTrapTargetIndex,
+  getHeaderTranslateY,
+  isContactNavigationItem,
+} from '../lib/portfolioUi';
 
 interface HeaderProps {
   navItems: NavigationItem[];
@@ -189,7 +193,7 @@ export const Header: React.FC<HeaderProps> = ({
       >
         <div className="liquid-glass w-full px-5 sm:px-8 py-3 flex items-center justify-between border-b border-white/10 pointer-events-auto backdrop-blur-md">
           {/* Left Desktop Nav Links */}
-          <div className="hidden xl:flex items-center gap-6">
+          <div className="hidden 2xl:flex items-center gap-6">
             {leftNav.map((item) => {
               const isActive = currentSlide === item.targetSlide;
               return (
@@ -216,7 +220,7 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             onClick={() => onNavigateToSlide(0)}
             data-cursor-tone="accent"
-            className="group my-0 mx-auto flex cursor-pointer flex-col items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F4B860] focus-visible:ring-offset-4 focus-visible:ring-offset-black/80 xl:mx-0"
+            className="group my-0 mx-auto flex cursor-pointer flex-col items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F4B860] focus-visible:ring-offset-4 focus-visible:ring-offset-black/80 2xl:mx-0"
           >
             <div className="flex items-center gap-2">
               <Film className="w-4 h-4 text-white/90 group-hover:scale-110 transition-transform" />
@@ -230,10 +234,10 @@ export const Header: React.FC<HeaderProps> = ({
           </button>
 
           {/* Right Desktop Nav Links */}
-          <div className="hidden xl:flex items-center gap-6">
+          <div className="hidden 2xl:flex items-center gap-6">
             {rightNav.map((item) => {
               const isActive = currentSlide === item.targetSlide;
-              const isContactCta = item.targetSlide === 8;
+              const isContactCta = isContactNavigationItem(item.id);
               return (
                 <button
                   key={item.id}
@@ -271,7 +275,7 @@ export const Header: React.FC<HeaderProps> = ({
             aria-controls={drawerId}
             aria-haspopup="dialog"
             data-cursor-tone="accent"
-            className="xl:hidden p-2 text-white/90 cursor-pointer"
+            className="2xl:hidden p-2 text-white/90 cursor-pointer"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -287,7 +291,7 @@ export const Header: React.FC<HeaderProps> = ({
           aria-modal="true"
           aria-labelledby={drawerTitleId}
           tabIndex={-1}
-          className="fixed inset-0 z-40 xl:hidden pt-24 pb-8 px-8 bg-black/95 text-white flex flex-col justify-between backdrop-blur-2xl"
+          className="fixed inset-0 z-40 2xl:hidden pt-24 pb-8 px-8 bg-black/95 text-white flex flex-col justify-between backdrop-blur-2xl"
         >
           <div className="flex flex-col gap-4 overflow-y-auto">
             <p
@@ -303,7 +307,7 @@ export const Header: React.FC<HeaderProps> = ({
                   setDrawerOpen(false);
                   window.setTimeout(() => onNavigateToSlide(item.targetSlide), 0);
                 }}
-                data-cursor-tone={item.targetSlide === 8 ? 'accent' : 'light'}
+                data-cursor-tone={isContactNavigationItem(item.id) ? 'accent' : 'light'}
                 className={`text-left font-instrument text-2xl tracking-wide transition-colors py-1 flex items-center justify-between ${
                   currentSlide === item.targetSlide
                     ? 'text-white font-bold'

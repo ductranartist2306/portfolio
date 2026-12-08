@@ -92,22 +92,12 @@ export const S2About: React.FC<S2AboutProps> = ({ data, brand }) => {
               LĨNH VỰC SẢN XUẤT CHÍNH
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 font-body text-sm text-[#B8C2CC]">
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#00D9FF]" />
-                <span>Video Quảng Cáo Thương Hiệu</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#00D9FF]" />
-                <span>Video TVC </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#00D9FF]" />
-                <span>Video TikTok / Shorts / Reels</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#00D9FF]" />
-                <span>Video Intro Event & Ảnh Chụp Event</span>
-              </div>
+              {data.specializations.map((specialization: string) => (
+                <div key={specialization} className="flex items-start gap-2">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#00D9FF]" />
+                  <span>{specialization}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>

@@ -12,6 +12,7 @@ import { S4Commercials } from './components/S4Commercials';
 import { S5Animation } from './components/S5Animation';
 import { S6TikTok } from './components/S6TikTok';
 import { S7Reviews } from './components/S7Reviews';
+import { S6ContentCreator } from './components/S6ContentCreator';
 import { S8Events } from './components/S8Events';
 import { S9Contact } from './components/S9Contact';
 import {
@@ -450,7 +451,7 @@ export function App() {
   return (
     <div className="relative h-dvh w-screen overflow-hidden bg-[#130c08] font-body text-white">
       <CustomCursor reducedMotion={reducedMotion} />
-      <GoldenPortalBackground reducedMotion={reducedMotion} />
+      <GoldenPortalBackground currentSlide={currentSlide} reducedMotion={reducedMotion} />
 
       <Header
         navItems={navItems}
@@ -524,8 +525,8 @@ export function App() {
           className="magazine-slide absolute inset-0 h-full w-full"
           style={{ display: currentSlide === 4 ? 'block' : 'none' }}
         >
-          <S5Animation
-            data={slidesData.s5}
+          <S7Reviews
+            data={slidesData.s7}
             isActive={currentSlide === 4}
             reducedMotion={reducedMotion}
           />
@@ -537,8 +538,8 @@ export function App() {
           className="magazine-slide absolute inset-0 h-full w-full"
           style={{ display: currentSlide === 5 ? 'block' : 'none' }}
         >
-          <S6TikTok
-            data={slidesData.s6}
+          <S6ContentCreator
+            data={slidesData.s10}
             isActive={currentSlide === 5}
             reducedMotion={reducedMotion}
           />
@@ -550,8 +551,8 @@ export function App() {
           className="magazine-slide absolute inset-0 h-full w-full"
           style={{ display: currentSlide === 6 ? 'block' : 'none' }}
         >
-          <S7Reviews
-            data={slidesData.s7}
+          <S5Animation
+            data={slidesData.s5}
             isActive={currentSlide === 6}
             reducedMotion={reducedMotion}
           />
@@ -575,6 +576,19 @@ export function App() {
           id="slide-s9"
           className="magazine-slide absolute inset-0 h-full w-full"
           style={{ display: currentSlide === 8 ? 'block' : 'none' }}
+        >
+          <S6TikTok
+            data={slidesData.s6}
+            isActive={currentSlide === 8}
+            reducedMotion={reducedMotion}
+          />
+        </div>
+
+        <div
+          ref={(element) => { slidesRef.current[9] = element; }}
+          id="slide-s10"
+          className="magazine-slide absolute inset-0 h-full w-full"
+          style={{ display: currentSlide === 9 ? 'block' : 'none' }}
         >
           <S9Contact data={slidesData.s9} brand={contentData.brand} />
         </div>

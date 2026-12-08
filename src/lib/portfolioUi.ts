@@ -109,6 +109,10 @@ export function getHeaderTranslateY(scrollTop: number, headerHeight: number): nu
   return offset === 0 ? 0 : -offset;
 }
 
+export function isContactNavigationItem(itemId: string): boolean {
+  return itemId === 's10';
+}
+
 export function getMediaObjectFit(aspectRatio: MediaAspectRatio = '16:9'): 'cover' | 'contain' {
   return aspectRatio === '16:9' ? 'cover' : 'contain';
 }
@@ -163,6 +167,13 @@ export function getPortalAssetSources(baseUrl: string): PortalAssetSources {
     mobileAvif: assetUrl('golden-portal-mobile.avif'),
     mobileWebp: assetUrl('golden-portal-mobile.webp'),
   };
+}
+
+export function getPortfolioBackgroundSource(baseUrl: string, slideIndex: number): string {
+  const normalizedBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
+  const backgroundIndex = ((Math.trunc(slideIndex) % 9) + 9) % 9;
+
+  return `${normalizedBase}assets/backgrounds/portfolio-bg-${backgroundIndex + 1}.webp`;
 }
 
 export function shouldEnableCustomCursor(options: CursorCapabilityOptions): boolean {
@@ -255,6 +266,11 @@ function normalizeYouTubeUrl(value: string): URL | null {
     if (parsed.pathname === '/watch') {
       const videoId = parsed.searchParams.get('v');
       return videoId ? new URL(`https://www.youtube.com/embed/${videoId}`) : null;
+    }
+
+    const shortsMatch = parsed.pathname.match(/^\/shorts\/([^/]+)/);
+    if ((parsed.hostname === 'youtube.com' || parsed.hostname.endsWith('.youtube.com')) && shortsMatch) {
+      return new URL(`https://www.youtube.com/embed/${shortsMatch[1]}`);
     }
 
     return parsed;

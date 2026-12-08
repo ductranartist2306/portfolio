@@ -13,7 +13,9 @@ import {
   getMediaObjectFit,
   getMediaStageClass,
   getPortalAssetSources,
+  getPortfolioBackgroundSource,
   getNextMediaSourceIndex,
+  isContactNavigationItem,
   getShowcaseScrollTop,
   PIXEL_NAVIGATION_COMMIT_IDLE_MS,
   shouldHoldTransitionInput,
@@ -66,6 +68,18 @@ test('active YouTube media exposes controls and scopes autoplay to motion prefer
   assert.equal(new URL(activeUrl).searchParams.get('mute'), '1');
   assert.ok(reducedUrl);
   assert.equal(new URL(reducedUrl).searchParams.get('autoplay'), '0');
+});
+
+test('YouTube Shorts URLs become valid embed URLs', () => {
+  const embedUrl = buildYouTubeEmbedUrl('https://youtube.com/shorts/JyFPNMFUr94?feature=share', {
+    isActive: true,
+    autoplay: false,
+    reducedMotion: false,
+  });
+
+  assert.ok(embedUrl);
+  assert.equal(new URL(embedUrl).pathname, '/embed/JyFPNMFUr94');
+  assert.equal(new URL(embedUrl).searchParams.get('controls'), '1');
 });
 
 test('non-landscape native sources remain contained inside their presentation stage', () => {
@@ -127,6 +141,21 @@ test('portal asset URLs honor the GitHub Pages base path', () => {
   assert.equal(getPortalAssetSources('/portfolio').desktopAvif, '/portfolio/assets/golden-portal-desktop.avif');
 });
 
+test('portfolio backgrounds select uploaded collage tiles and reuse one for slide ten', () => {
+  assert.equal(
+    getPortfolioBackgroundSource('/portfolio', 0),
+    '/portfolio/assets/backgrounds/portfolio-bg-1.webp'
+  );
+  assert.equal(
+    getPortfolioBackgroundSource('/portfolio', 8),
+    '/portfolio/assets/backgrounds/portfolio-bg-9.webp'
+  );
+  assert.equal(
+    getPortfolioBackgroundSource('/portfolio', 9),
+    '/portfolio/assets/backgrounds/portfolio-bg-1.webp'
+  );
+});
+
 test('focus trap wraps only at drawer boundaries', () => {
   assert.equal(getFocusTrapTargetIndex({ activeIndex: 0, count: 4, shiftKey: true }), 3);
   assert.equal(getFocusTrapTargetIndex({ activeIndex: 3, count: 4, shiftKey: false }), 0);
@@ -167,6 +196,13 @@ test('cursor palettes provide explicit light, dark, and accent contrast modes', 
     trail: 'rgba(64, 32, 12, 0.58)',
   });
   assert.equal(getCursorPalette('accent').foreground, '#F4B860');
+});
+
+// Value: protects=only the final contact navigation item gets the contact CTA; fails_when=the helper misidentifies s10 or marks another section; why_new=slide indices changed from eight to nine during the split; seam=none
+test('only the contact item ID receives contact CTA treatment', () => {
+  assert.equal(isContactNavigationItem('s10'), true);
+  assert.equal(isContactNavigationItem('s9'), false);
+  assert.equal(isContactNavigationItem('s7'), false);
 });
 
 test('open navigation drawer suspends slide navigation', () => {

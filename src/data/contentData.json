@@ -2,7 +2,7 @@
   "brand": {
     "name": "TRẦN ANH ĐỨC",
     "shortName": "TAD",
-    "role": "EDITOR - FILMMAKER",
+    "role": "FILMMAKER • CONTENT CREATOR",
     "secondaryTitle": "Media Specialist",
     "experienceYears": "5+",
     "bio": "Với hơn 5 năm kinh nghiệm quay phim, chụp ảnh, edit video. Tôi luôn mong muốn nâng cao kỹ năng quay cũng như kỹ năng Edit Video của bản thân. Sử dụng thành thạo các phần mềm như Adobe Premiere Pro, After Effects, PTS, CapCut. Đã từng tham gia nhiều dự án từ video quảng cáo, sự kiện và các dạng video ngắn.",
@@ -45,11 +45,12 @@
     { "id": "s2", "label": "Giới Thiệu", "targetSlide": 1 },
     { "id": "s3", "label": "Kinh Nghiệm Làm Việc", "targetSlide": 2 },
     { "id": "s4", "label": "Video Quảng Cáo", "targetSlide": 3 },
-    { "id": "s5", "label": "Video TVC", "targetSlide": 4 },
-    { "id": "s6", "label": "TikTok & Animation", "targetSlide": 5 },
-    { "id": "s7", "label": "Video Review Sản Phẩm", "targetSlide": 6 },
+    { "id": "s5", "label": "Video Review Sản Phẩm", "targetSlide": 4 },
+    { "id": "s6", "label": "VJ / Content Creator", "targetSlide": 5 },
+    { "id": "s7", "label": "Video TVC", "targetSlide": 6 },
     { "id": "s8", "label": "Sự Kiện & Community", "targetSlide": 7 },
-    { "id": "s9", "label": "Liên Hệ", "targetSlide": 8 }
+    { "id": "s9", "label": "TikTok & Animation", "targetSlide": 8 },
+    { "id": "s10", "label": "Liên Hệ", "targetSlide": 9 }
   ],
   "slides": {
     "s1": {
@@ -59,7 +60,7 @@
       "subtitle": "EDITOR - FILMMAKER",
       "author": "TRAN ANH DUC",
       "tagline": "THIS IS ME, DOING WHAT I LOVE",
-      "locationTag": "MEDIA SPECIALIST / HANOI, VIETNAM",
+      "locationTag": "HANOI, VIETNAM",
       "media": {
         "fileName": "s1_hero_showreel_4k.mp4",
         "path": "./assets/s1_hero_showreel_4k.mp4",
@@ -75,8 +76,8 @@
       "index": "S2",
       "title": "GIỚI THIỆU",
       "subtitle": "TRAN ANH DUC",
-      "headline": "Sáng Tạo Hình Ảnh & Dựng Phim Chuyên Nghiệp",
-      "body": "Với hơn 5 năm kinh nghiệm quay phim, chụp ảnh, edit video. Tôi luôn mong muốn nâng cao kỹ năng quay cũng như kỹ năng Edit Video của bản thân. Sử dụng thành thạo các phần mềm như Adobe Premiere Pro, After Effects, PTS, CapCut. Đã từng tham gia nhiều dự án từ video quảng cáo, sự kiện và các dạng video ngắn.",
+      "headline": "SÁNG TẠO NỘI DUNG, DẪN CHUYỆN & SẢN XUẤT VIDEO",
+      "body": "Với hơn 5 năm kinh nghiệm sản xuất hình ảnh và dựng phim, tôi không chỉ đứng sau máy quay mà còn trực tiếp xây dựng kịch bản và dẫn chuyện trước ống kính trong vai trò Content Creator & VJ. Sự kết hợp giữa tư duy nội dung, khả năng truyền tải tự nhiên và kỹ năng hậu kỳ chuyên sâu giúp tôi tạo ra những sản phẩm video trọn vẹn—từ TVC, quảng cáo thương hiệu đến các chuỗi video ngắn bứt phá tương tác.",
       "media": {
         "fileName": "446x558.png",
         "path": "/src/assets/images/446x558.png",
@@ -86,8 +87,14 @@
       "highlights": [
         "Adobe Premiere Pro",
         "After Effects",
-        "PTS",
+        "Adobe Photoshop",
         "CapCut"
+      ],
+      "specializations": [
+        "VJ / Host Review & Trải nghiệm sản phẩm",
+        "Xây dựng kịch bản & Định hướng nội dung kênh (TikTok/YouTube)",
+        "Video Quảng Cáo Thương Hiệu",
+        "Video TVC"
       ]
     },
     "s3": {
@@ -150,7 +157,17 @@
             "Quay phim, chụp ảnh, thiết kế và sản xuất hậu kỳ, dựng phim (âm thanh, hình ảnh, kỹ xảo...) cho các clip quảng cáo, đại lý liên kết.",
             "Xây dựng kế hoạch, lên ý tưởng, thiết kế và thực hiện hệ thống video của công ty, sản phẩm.",
             "Kết nối và tạo network với KOC, KOL công ty chuyên về Media.",
-            "Xây dựng nội dung video, hình ảnh trên kênh truyền thông của công ty trên các nền tảng mạng xã hội."
+            "Xây dựng nội dung, tham gia dẫn video trên kênh truyền thông của công ty trên các nền tảng mạng xã hội."
+          ]
+        },
+        {
+          "company": "CÔNG TY CỔ PHẦN Ô TÔ TMT",
+          "role": "Chuyên viên Media",
+          "period": "2026 - nay",
+          "highlights": [
+            "Quay phim, chụp ảnh, sản xuất hậu kỳ và dựng phim cho các nền tảng mạng xã hội của công ty.",
+            "Xây dựng nội dung và tham gia dẫn video trên các kênh truyền thông của công ty.",
+            "Xây dựng kịch bản, sản xuất và quản lý nội dung bài viết và video trên Facebook, YouTube, TikTok và các nền tảng mạng xã hội khác."
           ]
         }
       ]
@@ -293,9 +310,9 @@
     "s7": {
       "id": "s7",
       "index": "S7",
-      "title": "VJ / CONTENT CREATOR",
-      "subtitle": "CREATIVE STORYTELLING & ON-CAMERA CONTENT",
-      "description": "Sáng tạo nội dung video từ ý tưởng đến thành phẩm, kết hợp storytelling, hình ảnh và phong cách thể hiện phù hợp cho social, campaign và thương hiệu.",
+      "title": "VIDEO REVIEW SẢN PHẨM",
+      "subtitle": "PRODUCT REVIEW & ON-CAMERA CONTENT",
+      "description": "Các video đánh giá sản phẩm và trải nghiệm ô tô theo phong cách kể chuyện tự nhiên, tối ưu cho nền tảng video ngắn.",
       "reviews": [
         {
           "id": "rev_1",
@@ -319,9 +336,9 @@
         },
         {
           "id": "rev_3",
-          "title": "[TODO: tiêu đề đang chờ từ sheet]",
+          "title": "TMT E-GREEN — Hệ Sinh Thái Trạm Sạc",
           "category": "VJ / Content Creator",
-          "description": "[TODO: mô tả đang chờ từ sheet]",
+          "description": "Sản phẩm video dọc tối ưu cho nền tảng số nhằm giới thiệu chính sách đồng hành phát triển mạng lưới trạm sạc cùng TMT E-GREEN. Cấu trúc kịch bản đi thẳng vào quyền lợi đại lý kết hợp nhịp cắt dựng linh hoạt giúp giữ chân người xem, tối ưu độ nhận diện và thúc đẩy chuyển đổi cho chiến dịch mở rộng hệ thống.",
           "youtubeUrl": "https://www.youtube.com/embed/Lj91IIfJVSg",
           "posterUrl": "./assets/video-poster-portrait.webp",
           "aspectRatio": "9:16",
@@ -383,6 +400,42 @@
         "fallbackVideoUrl": "https://assets.mixkit.co/videos/preview/mixkit-abstract-glowing-particles-in-motion-41486-large.mp4",
         "iconsSvg": "s7_social_icons.svg"
       }
+    },
+    "s10": {
+      "id": "s10",
+      "index": "S6",
+      "title": "VJ / CONTENT CREATOR",
+      "subtitle": "CREATIVE STORYTELLING & ON-CAMERA CONTENT",
+      "description": "Sáng tạo nội dung từ ý tưởng đến thành phẩm, kết hợp dẫn chuyện tự nhiên, hình ảnh và hậu kỳ cho các chiến dịch thương hiệu.",
+      "videos": [
+        {
+          "id": "creator_4",
+          "title": "Vietnam Mobility Show 2026 — Event Recap",
+          "subtitle": "Sản xuất & Dẫn chuyện video review sự kiện ô tô",
+          "description": "Video tổng quan Triển lãm Phương tiện Di chuyển Việt Nam 2026 theo phong cách walk-and-talk năng động. Dẫn người xem qua các điểm nhấn từ VinFast VF Wild, Mercedes-Benz và BYD đến khu trưng bày Porsche cổ và khu lái thử; lời dẫn tự nhiên kết hợp nhịp dựng nhanh, đan xen cảnh thực tế với các góc máy đặc tả xe.",
+          "youtubeUrl": "https://youtube.com/shorts/JyFPNMFUr94?feature=share",
+          "posterUrl": "./assets/video-poster-portrait.webp",
+          "aspectRatio": "9:16"
+        },
+        {
+          "id": "creator_5",
+          "title": "Wuling Darion — Chiến Dịch Ưu Đãi Tháng 11",
+          "subtitle": "Sản xuất & Dẫn chuyện video thương mại ô tô",
+          "description": "Video truyền thông thương mại giới thiệu chương trình ưu đãi tháng 11 của Wuling Darion trên nền tảng video dọc. Lời dẫn tại hiện trường đan xen cùng các góc máy đặc tả ngoại thất, khoang lái và cửa lùa điện, giúp làm rõ giá trị sản phẩm và biến thông tin bảng giá thành một thước phim trực quan, dễ xem.",
+          "youtubeUrl": "https://youtube.com/shorts/aiRPsxYmk-g?feature=share",
+          "posterUrl": "./assets/video-poster-portrait.webp",
+          "aspectRatio": "9:16"
+        },
+        {
+          "id": "creator_6",
+          "title": "TMT E-Motor — Chính Sách Hợp Tác Đại Lý",
+          "subtitle": "Sản xuất & Dẫn chuyện video truyền thông B2B",
+          "description": "Video ngắn truyền thông chính sách mở đại lý xe máy điện TMT E-Motor, tập trung giải đáp vốn đầu tư và quyền lợi. Lời dẫn đối thoại tự nhiên tại kho xe thực tế kết hợp nhịp dựng nhanh và text động để nội dung B2B dễ nắm bắt, khuyến khích đối tác liên hệ tư vấn.",
+          "youtubeUrl": "https://youtube.com/shorts/JRfefp35mhw?feature=share",
+          "posterUrl": "./assets/video-poster-portrait.webp",
+          "aspectRatio": "9:16"
+        }
+      ]
     }
   }
 }

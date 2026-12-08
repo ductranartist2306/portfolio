@@ -8,6 +8,7 @@ const showcaseComponents = [
   'S5Animation',
   'S6TikTok',
   'S7Reviews',
+  'S6ContentCreator',
   'S8Events',
 ];
 

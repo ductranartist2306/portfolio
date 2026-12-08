@@ -7,6 +7,9 @@ const appPath = new URL('../App.tsx', import.meta.url);
 const contentPath = new URL('../data/contentData.json', import.meta.url);
 const s1Path = new URL('../components/S1Hero.tsx', import.meta.url);
 const s3Path = new URL('../components/S3Experience.tsx', import.meta.url);
+const s2Path = new URL('../components/S2About.tsx', import.meta.url);
+const s7Path = new URL('../components/S7Reviews.tsx', import.meta.url);
+const headerPath = new URL('../components/Header.tsx', import.meta.url);
 const cssPath = new URL('../index.css', import.meta.url);
 
 test('custom cursor keeps only the particle canvas and never hides the native cursor', async () => {
@@ -55,7 +58,7 @@ test('pixel wheel streams schedule one quiet-end transition without a global coo
   assert.match(wheelHandler, /schedulePixelSlideNavigation\(direction, now\)/);
 });
 
-test('S3 keeps the four approved roles in chronological order', async () => {
+test('S3 keeps the five approved roles in chronological order', async () => {
   const content = JSON.parse(await readFile(contentPath, 'utf8'));
   const companies = content.slides.s3.timeline.map((item: { company: string }) => item.company);
 
@@ -64,7 +67,29 @@ test('S3 keeps the four approved roles in chronological order', async () => {
     'CÔNG TY CỔ PHẦN TẬP ĐOÀN BALIOGO',
     'CÔNG TY CỔ PHẦN GOVI VIỆT NAM',
     'CÔNG TY CỔ PHẦN CARNOW',
+    'CÔNG TY CỔ PHẦN Ô TÔ TMT',
   ]);
+});
+
+test('S2 renders the supplied specializations from content data', async () => {
+  const source = await readFile(s2Path, 'utf8');
+
+  assert.match(source, /data\.specializations\.map/);
+  assert.doesNotMatch(source, /Video Intro Event & Ảnh Chụp Event/);
+});
+
+test('S7 stacks portrait review cards on narrow screens', async () => {
+  const source = await readFile(s7Path, 'utf8');
+
+  assert.match(source, /grid-cols-1[^"']*sm:grid-cols-2[^"']*lg:grid-cols-3/);
+});
+
+test('the ten-section desktop navigation waits until the widest breakpoint', async () => {
+  const source = await readFile(headerPath, 'utf8');
+
+  assert.equal(source.match(/hidden 2xl:flex/g)?.length, 2);
+  assert.equal(source.match(/2xl:hidden/g)?.length, 2);
+  assert.match(source, /2xl:mx-0/);
 });
 
 test('S3 renders one compact vertical timeline without duplicated employer UI', async () => {

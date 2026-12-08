@@ -2,17 +2,23 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.2.1.0] - 2026-12-08
+
+### Changed
+
+- Group product reviews with VJ / Content Creator videos on one page, removing the separate navigation entry.
+
 ## [0.2.0.0] - 2026-12-08
 
 ### Added
 
-- Combine product reviews and three supplied short-form videos on the VJ / Content Creator page.
+- Add a dedicated VJ / Content Creator page with three supplied short-form videos.
 - Use the uploaded collage for softly blurred backgrounds across the portfolio sections.
 - Add the TMT automotive media role and the supplied product-review content.
 
 ### Changed
 
-- Reorder the portfolio navigation to group product reviews with VJ / Content Creator work.
+- Reorder the portfolio navigation to keep product reviews and VJ work on separate pages.
 - Update the introduction to describe content creation, hosting and video production.
 - Make the expanded navigation fit more screen widths and stack review cards on phones.
 

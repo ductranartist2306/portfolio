@@ -229,7 +229,7 @@ export const Header: React.FC<HeaderProps> = ({
               </span>
             </div>
             <span className="font-mono-tech text-[9px] text-white/60 tracking-[0.2em] uppercase font-medium">
-              EDITOR • FILMMAKER
+              EDITOR • FILMMAKER • VJ
             </span>
           </button>
 

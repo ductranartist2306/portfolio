@@ -69,9 +69,14 @@ test('creator page renders one usable card for each supplied video', () => {
   assert.equal((markup.match(/<button\b/g) ?? []).length, 6);
 });
 
-test('about copy and hero location use the supplied positioning', () => {
+test('header, hero, and contact roles include VJ in the supplied positioning', async () => {
+  const header = await readFile(new URL('../components/Header.tsx', import.meta.url), 'utf8');
+
+  assert.match(header, /EDITOR • FILMMAKER • VJ/);
   assert.equal(content.slides.s1.locationTag, 'HANOI, VIETNAM');
-  assert.equal(content.brand.role, 'FILMMAKER • CONTENT CREATOR');
+  assert.equal(content.brand.role, 'FILMMAKER • VJ / CONTENT CREATOR');
+  assert.equal(content.slides.s1.subtitle, 'EDITOR - FILMMAKER - VJ');
+  assert.equal(content.slides.s9.contactDetails.role, 'VIDEO EDITOR / FILMMAKER / VJ');
   assert.equal(
     content.slides.s2.headline,
     'SÁNG TẠO NỘI DUNG, DẪN CHUYỆN & SẢN XUẤT VIDEO'

@@ -1,5 +1,6 @@
 import React from 'react';
 import { VideoCard } from './VideoCard';
+import { S7Reviews } from './S7Reviews';
 
 interface S6ContentCreatorProps {
   data: any;
@@ -55,6 +56,12 @@ export const S6ContentCreator: React.FC<S6ContentCreatorProps> = ({
           </div>
         ))}
       </div>
+
+      <S7Reviews
+        data={data.reviewSection}
+        isActive={isActive}
+        reducedMotion={reducedMotion}
+      />
     </div>
   );
 };

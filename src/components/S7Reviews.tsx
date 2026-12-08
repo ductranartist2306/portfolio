@@ -15,8 +15,7 @@ export const S7Reviews: React.FC<S7ReviewsProps> = ({
 }) => {
   return (
     <div
-      className="portal-section relative h-full min-h-screen w-full overflow-y-auto px-6 pb-16 pt-32 text-white lg:px-16"
-      data-slide-scroll
+      className="mx-auto mt-14 max-w-6xl border-t border-white/10 pt-10 pb-8 text-white"
     >
       {/* Header Eyebrow */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between border-b border-white/10 pb-6 mb-8 gap-4">
@@ -33,7 +32,7 @@ export const S7Reviews: React.FC<S7ReviewsProps> = ({
         </p>
       </div>
 
-      {/* Four portrait YouTube showcases in a horizontal row */}
+      {/* Product review videos share the creator page's scroll area */}
       <div
         data-showcase-focus
         className="mx-auto grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"

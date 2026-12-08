@@ -67,6 +67,8 @@ test('creator page renders one usable card for each supplied video', () => {
     assert.equal(markup.includes(video.title), true);
   }
   assert.equal((markup.match(/<button\b/g) ?? []).length, 6);
+  assert.equal((markup.match(/data-showcase-focus/g) ?? []).length, 1);
+  assert.doesNotMatch(markup, /VIDEO REVIEW SẢN PHẨM|PRODUCT REVIEW & ON-CAMERA CONTENT/);
 });
 
 test('header, hero, and contact roles include VJ in the supplied positioning', async () => {
@@ -110,6 +112,7 @@ test('CarNow experience includes on-camera content work from the update notes', 
 test('TMT E-GREEN is the newest experience and the creator page has three supplied videos', () => {
   const latestExperience = content.slides.s3.timeline.at(-1);
   assert.equal(latestExperience.company, 'CÔNG TY CỔ PHẦN Ô TÔ TMT');
+  assert.equal(latestExperience.role, 'Chuyên viên Media / VJ');
   assert.equal(latestExperience.period, '2026 - nay');
 
   const creatorVideos = content.slides.s10.videos;

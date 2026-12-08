@@ -1,6 +1,5 @@
 import React from 'react';
 import { VideoCard } from './VideoCard';
-import { S7Reviews } from './S7Reviews';
 
 interface S6ContentCreatorProps {
   data: any;
@@ -34,17 +33,19 @@ export const S6ContentCreator: React.FC<S6ContentCreatorProps> = ({
 
       <div
         data-showcase-focus
-        className="mx-auto grid max-w-6xl grid-cols-1 items-stretch gap-6 sm:grid-cols-2 xl:grid-cols-3"
+        className="mx-auto grid max-w-6xl grid-cols-1 items-stretch gap-6 md:grid-cols-3"
       >
-        {data.videos.map((video: any) => (
+        {[...data.videos, ...data.reviewSection.reviews].map((video: any) => (
           <div
             key={video.id}
             className="mx-auto flex h-full w-full max-w-sm flex-col rounded-[28px] border border-[#00D9FF]/20 bg-[#141B24]/75 p-4 transition-colors hover:border-[#00D9FF] sm:p-5"
           >
             <VideoCard
               title={video.title}
-              subtitle={video.subtitle}
+              subtitle={video.subtitle ?? video.category}
               description={video.description}
+              videoPath={video.videoPath ?? video.videoUrl}
+              fallbackUrl={video.fallbackUrl ?? video.videoUrl}
               youtubeUrl={video.youtubeUrl}
               posterUrl={video.posterUrl}
               sourceAspectRatio={video.aspectRatio as any}
@@ -56,12 +57,6 @@ export const S6ContentCreator: React.FC<S6ContentCreatorProps> = ({
           </div>
         ))}
       </div>
-
-      <S7Reviews
-        data={data.reviewSection}
-        isActive={isActive}
-        reducedMotion={reducedMotion}
-      />
     </div>
   );
 };

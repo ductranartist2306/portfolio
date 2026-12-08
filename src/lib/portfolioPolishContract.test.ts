@@ -8,7 +8,7 @@ const contentPath = new URL('../data/contentData.json', import.meta.url);
 const s1Path = new URL('../components/S1Hero.tsx', import.meta.url);
 const s3Path = new URL('../components/S3Experience.tsx', import.meta.url);
 const s2Path = new URL('../components/S2About.tsx', import.meta.url);
-const s7Path = new URL('../components/S7Reviews.tsx', import.meta.url);
+const creatorPath = new URL('../components/S6ContentCreator.tsx', import.meta.url);
 const headerPath = new URL('../components/Header.tsx', import.meta.url);
 const cssPath = new URL('../index.css', import.meta.url);
 
@@ -78,10 +78,11 @@ test('S2 renders the supplied specializations from content data', async () => {
   assert.doesNotMatch(source, /Video Intro Event & Ảnh Chụp Event/);
 });
 
-test('product review cards stack inside the creator page on narrow screens', async () => {
-  const source = await readFile(s7Path, 'utf8');
+test('creator and review cards share one responsive grid', async () => {
+  const source = await readFile(creatorPath, 'utf8');
 
-  assert.match(source, /grid-cols-1[^"']*sm:grid-cols-2[^"']*lg:grid-cols-3/);
+  assert.match(source, /grid-cols-1[^"']*md:grid-cols-3/);
+  assert.match(source, /\.\.\.data\.videos, \.\.\.data\.reviewSection\.reviews/);
 });
 
 test('the nine-section desktop navigation waits until the widest breakpoint', async () => {

@@ -9,7 +9,7 @@ const content = JSON.parse(
   await readFile(new URL('../data/contentData.json', import.meta.url), 'utf8')
 );
 
-test('navigation follows the ten section portfolio order', () => {
+test('navigation follows the nine section portfolio order', () => {
   assert.deepEqual(
     content.navigation.map((item: { label: string; targetSlide: number }) => [
       item.label,
@@ -20,25 +20,23 @@ test('navigation follows the ten section portfolio order', () => {
       ['Giới Thiệu', 1],
       ['Kinh Nghiệm Làm Việc', 2],
       ['Video Quảng Cáo', 3],
-      ['Video Review Sản Phẩm', 4],
-      ['VJ / Content Creator', 5],
-      ['Video TVC', 6],
-      ['Sự Kiện & Community', 7],
-      ['TikTok & Animation', 8],
-      ['Liên Hệ', 9],
+      ['VJ / Content Creator', 4],
+      ['Video TVC', 5],
+      ['Sự Kiện & Community', 6],
+      ['TikTok & Animation', 7],
+      ['Liên Hệ', 8],
     ]
   );
 });
 
 // Value: protects=nav slots render their matching slide components; fails_when=the App JSX maps a slot to the wrong data or component; why_new=the data contract test does not inspect App composition; seam=none
-test('App composes the ten slides in the declared navigation order', async () => {
+test('App composes the nine slides in the declared navigation order', async () => {
   const app = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
   const slideOrder = [
     '<S1Hero',
     '<S2About',
     '<S3Experience',
     '<S4Commercials',
-    '<S7Reviews',
     '<S6ContentCreator',
     '<S5Animation',
     '<S8Events',
@@ -49,6 +47,7 @@ test('App composes the ten slides in the declared navigation order', async () =>
   assert.equal(slideOrder.every((position) => position >= 0), true);
   assert.deepEqual(slideOrder, [...slideOrder].sort((a, b) => a - b));
   assert.match(app, /<S6ContentCreator\s+data=\{slidesData\.s10\}/s);
+  assert.doesNotMatch(app, /<S7Reviews\s/);
 });
 
 // Value: protects=creator page renders all supplied video cards; fails_when=its map stops rendering one or more videos; why_new=content assertions alone don't cover component rendering; seam=none
@@ -61,15 +60,23 @@ test('creator page renders one usable card for each supplied video', () => {
     })
   );
 
-  for (const video of content.slides.s10.videos) {
+  for (const video of [
+    ...content.slides.s10.videos,
+    ...content.slides.s10.reviewSection.reviews,
+  ]) {
     assert.equal(markup.includes(video.title), true);
   }
-  assert.equal((markup.match(/<button\b/g) ?? []).length, 3);
+  assert.equal((markup.match(/<button\b/g) ?? []).length, 6);
 });
 
-test('about copy and hero location use the supplied positioning', () => {
+test('header, hero, and contact roles include VJ in the supplied positioning', async () => {
+  const header = await readFile(new URL('../components/Header.tsx', import.meta.url), 'utf8');
+
+  assert.match(header, /EDITOR • FILMMAKER • VJ/);
   assert.equal(content.slides.s1.locationTag, 'HANOI, VIETNAM');
-  assert.equal(content.brand.role, 'FILMMAKER • CONTENT CREATOR');
+  assert.equal(content.brand.role, 'FILMMAKER • VJ / CONTENT CREATOR');
+  assert.equal(content.slides.s1.subtitle, 'EDITOR - FILMMAKER - VJ');
+  assert.equal(content.slides.s9.contactDetails.role, 'VIDEO EDITOR / FILMMAKER / VJ');
   assert.equal(
     content.slides.s2.headline,
     'SÁNG TẠO NỘI DUNG, DẪN CHUYỆN & SẢN XUẤT VIDEO'
@@ -79,16 +86,16 @@ test('about copy and hero location use the supplied positioning', () => {
 });
 
 test('the third product review uses the supplied TMT E-GREEN copy', () => {
-  const tmtReview = content.slides.s7.reviews[2];
+  const tmtReview = content.slides.s10.reviewSection.reviews[2];
 
   assert.equal(tmtReview.title, 'TMT E-GREEN — Hệ Sinh Thái Trạm Sạc');
   assert.match(tmtReview.description, /giúp giữ chân người xem/);
   assert.doesNotMatch(tmtReview.description, /TODO/);
 });
 
-test('the retained review slide is clearly labeled as product reviews after the split', () => {
-  assert.equal(content.slides.s7.title, 'VIDEO REVIEW SẢN PHẨM');
-  assert.match(content.slides.s7.description, /đánh giá sản phẩm/);
+test('product reviews are included within the VJ / Content Creator page data', () => {
+  assert.equal(content.slides.s10.reviewSection.reviews.length, 3);
+  assert.equal(content.navigation.some((item: { label: string }) => item.label === 'Video Review Sản Phẩm'), false);
 });
 
 test('CarNow experience includes on-camera content work from the update notes', () => {

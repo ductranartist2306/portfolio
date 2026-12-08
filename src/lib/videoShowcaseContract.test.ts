@@ -48,8 +48,9 @@ test('S6 exposes four real vertical YouTube showcases', () => {
   items.forEach((item) => assertEmbeddedShowcaseItem(item, '9:16'));
 });
 
-test('S7 exposes three real vertical YouTube showcases', () => {
-  const items = slides.s7.reviews as ShowcaseItem[];
+test('the VJ / Content Creator page exposes three vertical product reviews', () => {
+  const creator = slides.s10 as { reviewSection: { reviews: ShowcaseItem[] } };
+  const items = creator.reviewSection.reviews;
   assert.equal(items.length, 3);
   items.forEach((item) => assertEmbeddedShowcaseItem(item, '9:16'));
 });

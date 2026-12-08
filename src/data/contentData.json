@@ -2,7 +2,7 @@
   "brand": {
     "name": "TRẦN ANH ĐỨC",
     "shortName": "TAD",
-    "role": "FILMMAKER • CONTENT CREATOR",
+    "role": "FILMMAKER • VJ / CONTENT CREATOR",
     "secondaryTitle": "Media Specialist",
     "experienceYears": "5+",
     "bio": "Với hơn 5 năm kinh nghiệm quay phim, chụp ảnh, edit video. Tôi luôn mong muốn nâng cao kỹ năng quay cũng như kỹ năng Edit Video của bản thân. Sử dụng thành thạo các phần mềm như Adobe Premiere Pro, After Effects, PTS, CapCut. Đã từng tham gia nhiều dự án từ video quảng cáo, sự kiện và các dạng video ngắn.",
@@ -45,19 +45,18 @@
     { "id": "s2", "label": "Giới Thiệu", "targetSlide": 1 },
     { "id": "s3", "label": "Kinh Nghiệm Làm Việc", "targetSlide": 2 },
     { "id": "s4", "label": "Video Quảng Cáo", "targetSlide": 3 },
-    { "id": "s5", "label": "Video Review Sản Phẩm", "targetSlide": 4 },
-    { "id": "s6", "label": "VJ / Content Creator", "targetSlide": 5 },
-    { "id": "s7", "label": "Video TVC", "targetSlide": 6 },
-    { "id": "s8", "label": "Sự Kiện & Community", "targetSlide": 7 },
-    { "id": "s9", "label": "TikTok & Animation", "targetSlide": 8 },
-    { "id": "s10", "label": "Liên Hệ", "targetSlide": 9 }
+    { "id": "s6", "label": "VJ / Content Creator", "targetSlide": 4 },
+    { "id": "s7", "label": "Video TVC", "targetSlide": 5 },
+    { "id": "s8", "label": "Sự Kiện & Community", "targetSlide": 6 },
+    { "id": "s9", "label": "TikTok & Animation", "targetSlide": 7 },
+    { "id": "s10", "label": "Liên Hệ", "targetSlide": 8 }
   ],
   "slides": {
     "s1": {
       "id": "s1",
       "index": "S1",
       "title": "PORTFOLIO",
-      "subtitle": "EDITOR - FILMMAKER",
+      "subtitle": "EDITOR - FILMMAKER - VJ",
       "author": "TRAN ANH DUC",
       "tagline": "THIS IS ME, DOING WHAT I LOVE",
       "locationTag": "HANOI, VIETNAM",
@@ -211,7 +210,7 @@
     },
     "s5": {
       "id": "s5",
-      "index": "S5",
+      "index": "S6",
       "title": "Video TVC",
       "subtitle": "Television Video Commercials",
       "description": "Video TVC phục vụ truyền thông/định hướng doanh nghiệp.",
@@ -248,7 +247,7 @@
     },
     "s6": {
       "id": "s6",
-      "index": "S6",
+      "index": "S8",
       "title": "ADS / ANIMATION & PRODUCT VIDEO",
       "subtitle": "SHORT-FORM & KOL CAMPAIGNS",
       "description": "Nội dung ngắn hợp xu hướng, truyền thông thương hiệu với KOL/KOC, định dạng tối ưu cho TikTok, Instagram Reels và YouTube Shorts.",
@@ -307,48 +306,9 @@
         }
       ]
     },
-    "s7": {
-      "id": "s7",
-      "index": "S7",
-      "title": "VIDEO REVIEW SẢN PHẨM",
-      "subtitle": "PRODUCT REVIEW & ON-CAMERA CONTENT",
-      "description": "Các video đánh giá sản phẩm và trải nghiệm ô tô theo phong cách kể chuyện tự nhiên, tối ưu cho nền tảng video ngắn.",
-      "reviews": [
-        {
-          "id": "rev_1",
-          "title": "Lexus ES250 — Automotive Content",
-          "category": "Kịch bản & Sản xuất video review ô tô",
-          "description": "Sản phẩm video review ô tô mang phong cách kể chuyện (storytelling) gãy gọn và trực diện. Cách biên tập đan xen mượt mà giữa hình ảnh người dẫn chương trình và các góc máy đặc tả chi tiết xe giúp truyền tải rõ nét thông điệp về sự điềm tĩnh, đẳng cấp của mẫu sedan hạng sang.",
-          "youtubeUrl": "https://www.youtube.com/embed/BIwRIeyT2AY",
-          "posterUrl": "./assets/video-poster-portrait.webp",
-          "aspectRatio": "9:16",
-          "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
-        },
-        {
-          "id": "rev_2",
-          "title": "Toyota Alphard — Luxury Car Review",
-          "category": "Video đánh giá xe sang định dạng dọc",
-          "description": "Video review dòng MPV hạng sang Toyota Alphard tối ưu cho nền tảng video ngắn. Kịch bản đánh trúng tâm lý tệp khách hàng cao cấp [TODO: nội dung đầy đủ đang chờ từ sheet].",
-          "youtubeUrl": "https://www.youtube.com/embed/3Vh-wNtVoEo",
-          "posterUrl": "./assets/video-poster-portrait.webp",
-          "aspectRatio": "9:16",
-          "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
-        },
-        {
-          "id": "rev_3",
-          "title": "TMT E-GREEN — Hệ Sinh Thái Trạm Sạc",
-          "category": "VJ / Content Creator",
-          "description": "Sản phẩm video dọc tối ưu cho nền tảng số nhằm giới thiệu chính sách đồng hành phát triển mạng lưới trạm sạc cùng TMT E-GREEN. Cấu trúc kịch bản đi thẳng vào quyền lợi đại lý kết hợp nhịp cắt dựng linh hoạt giúp giữ chân người xem, tối ưu độ nhận diện và thúc đẩy chuyển đổi cho chiến dịch mở rộng hệ thống.",
-          "youtubeUrl": "https://www.youtube.com/embed/Lj91IIfJVSg",
-          "posterUrl": "./assets/video-poster-portrait.webp",
-          "aspectRatio": "9:16",
-          "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
-        }
-      ]
-    },
     "s8": {
       "id": "s8",
-      "index": "S8",
+      "index": "S7",
       "title": "Video Intro & Short Event",
       "subtitle": "EVENTS, CONFERENCES & COMMUNITY",
       "sections": [
@@ -383,7 +343,7 @@
       "subtitle": "LET'S WORK TOGETHER",
       "contactDetails": {
         "name": " TRAN ANH DUC",
-        "role": "VIDEO EDITOR / FILMMAKER",
+        "role": "VIDEO EDITOR / FILMMAKER / VJ",
         "address": "Tôn Đức Thắng, Văn Miếu - Quốc Tử Giám, Hà Nội",
         "phone": "0964221467",
         "email": "ductran.artist2306@gmail.com",
@@ -403,7 +363,7 @@
     },
     "s10": {
       "id": "s10",
-      "index": "S6",
+      "index": "S5",
       "title": "VJ / CONTENT CREATOR",
       "subtitle": "CREATIVE STORYTELLING & ON-CAMERA CONTENT",
       "description": "Sáng tạo nội dung từ ý tưởng đến thành phẩm, kết hợp dẫn chuyện tự nhiên, hình ảnh và hậu kỳ cho các chiến dịch thương hiệu.",
@@ -435,7 +395,44 @@
           "posterUrl": "./assets/video-poster-portrait.webp",
           "aspectRatio": "9:16"
         }
-      ]
+      ],
+      "reviewSection": {
+        "title": "VIDEO REVIEW SẢN PHẨM",
+        "subtitle": "PRODUCT REVIEW & ON-CAMERA CONTENT",
+        "description": "Các video đánh giá sản phẩm và trải nghiệm ô tô theo phong cách kể chuyện tự nhiên, tối ưu cho nền tảng video ngắn.",
+        "reviews": [
+          {
+            "id": "rev_1",
+            "title": "Lexus ES250 — Automotive Content",
+            "category": "Kịch bản & Sản xuất video review ô tô",
+            "description": "Sản phẩm video review ô tô mang phong cách kể chuyện (storytelling) gãy gọn và trực diện. Cách biên tập đan xen mượt mà giữa hình ảnh người dẫn chương trình và các góc máy đặc tả chi tiết xe giúp truyền tải rõ nét thông điệp về sự điềm tĩnh, đẳng cấp của mẫu sedan hạng sang.",
+            "youtubeUrl": "https://www.youtube.com/embed/BIwRIeyT2AY",
+            "posterUrl": "./assets/video-poster-portrait.webp",
+            "aspectRatio": "9:16",
+            "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
+          },
+          {
+            "id": "rev_2",
+            "title": "Toyota Alphard — Luxury Car Review",
+            "category": "Video đánh giá xe sang định dạng dọc",
+            "description": "Video review dòng MPV hạng sang Toyota Alphard tối ưu cho nền tảng video ngắn. Kịch bản đánh trúng tâm lý tệp khách hàng cao cấp [TODO: nội dung đầy đủ đang chờ từ sheet].",
+            "youtubeUrl": "https://www.youtube.com/embed/3Vh-wNtVoEo",
+            "posterUrl": "./assets/video-poster-portrait.webp",
+            "aspectRatio": "9:16",
+            "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
+          },
+          {
+            "id": "rev_3",
+            "title": "TMT E-GREEN — Hệ Sinh Thái Trạm Sạc",
+            "category": "VJ / Content Creator",
+            "description": "Sản phẩm video dọc tối ưu cho nền tảng số nhằm giới thiệu chính sách đồng hành phát triển mạng lưới trạm sạc cùng TMT E-GREEN. Cấu trúc kịch bản đi thẳng vào quyền lợi đại lý kết hợp nhịp cắt dựng linh hoạt giúp giữ chân người xem, tối ưu độ nhận diện và thúc đẩy chuyển đổi cho chiến dịch mở rộng hệ thống.",
+            "youtubeUrl": "https://www.youtube.com/embed/Lj91IIfJVSg",
+            "posterUrl": "./assets/video-poster-portrait.webp",
+            "aspectRatio": "9:16",
+            "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
+          }
+        ]
+      }
     }
   }
 }

@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.2.1.0] - 2026-12-08
+
+### Changed
+
+- Group product reviews with VJ / Content Creator videos on one page, removing the separate navigation entry.
+- Include VJ in the portfolio's editor and filmmaker role labels.
+
 ## [0.2.0.0] - 2026-12-08
 
 ### Added

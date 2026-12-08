@@ -78,13 +78,13 @@ test('S2 renders the supplied specializations from content data', async () => {
   assert.doesNotMatch(source, /Video Intro Event & Ảnh Chụp Event/);
 });
 
-test('S7 stacks portrait review cards on narrow screens', async () => {
+test('product review cards stack inside the creator page on narrow screens', async () => {
   const source = await readFile(s7Path, 'utf8');
 
   assert.match(source, /grid-cols-1[^"']*sm:grid-cols-2[^"']*lg:grid-cols-3/);
 });
 
-test('the ten-section desktop navigation waits until the widest breakpoint', async () => {
+test('the nine-section desktop navigation waits until the widest breakpoint', async () => {
   const source = await readFile(headerPath, 'utf8');
 
   assert.equal(source.match(/hidden 2xl:flex/g)?.length, 2);

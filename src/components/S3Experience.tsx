@@ -13,9 +13,19 @@ export const S3Experience: React.FC<S3ExperienceProps> = ({
   isActive = true,
   reducedMotion = false,
 }) => {
-  const [activeExp, setActiveExp] = useState(data.timeline.length - 1);
-  const startYear = data.timeline[0]?.period.split(' - ')[0]?.trim() ?? '';
-  const endYear = data.timeline.at(-1)?.period.split(' - ')[1]?.trim() ?? '';
+  const [activeExp, setActiveExp] = useState(0);
+  const yearStarts = data.timeline
+    .map((item: any) => parseInt(item.period.split(' - ')[0], 10))
+    .filter(Number.isFinite);
+  const yearEnds = data.timeline
+    .map((item: any) => parseInt(item.period.split(' - ')[1], 10))
+    .filter(Number.isFinite);
+  const startYear = yearStarts.length ? String(Math.min(...yearStarts)) : '';
+  const endYear = data.timeline.some((item: any) => /nay/i.test(item.period))
+    ? 'nay'
+    : yearEnds.length
+      ? String(Math.max(...yearEnds))
+      : '';
 
   return (
     <div

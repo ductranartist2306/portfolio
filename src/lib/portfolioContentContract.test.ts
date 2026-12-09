@@ -106,11 +106,12 @@ test('CarNow experience includes on-camera content work from the update notes', 
   );
 
   assert.ok(carNow);
+  assert.equal(carNow.period, '2024 - 2025');
   assert.ok(carNow.highlights.some((highlight: string) => /tham gia dẫn video/.test(highlight)));
 });
 
-test('TMT E-GREEN is the newest experience and the creator page has three supplied videos', () => {
-  const latestExperience = content.slides.s3.timeline.at(-1);
+test('TMT E-GREEN is the newest, first-listed experience and the creator page has three supplied videos', () => {
+  const latestExperience = content.slides.s3.timeline[0];
   assert.equal(latestExperience.company, 'CÔNG TY CỔ PHẦN Ô TÔ TMT');
   assert.equal(latestExperience.role, 'Chuyên viên Media / VJ');
   assert.equal(latestExperience.period, '2026 - nay');

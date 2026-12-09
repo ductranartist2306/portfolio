@@ -58,16 +58,16 @@ test('pixel wheel streams schedule one quiet-end transition without a global coo
   assert.match(wheelHandler, /schedulePixelSlideNavigation\(direction, now\)/);
 });
 
-test('S3 keeps the five approved roles in chronological order', async () => {
+test('S3 keeps the five approved roles in reverse-chronological order, newest first', async () => {
   const content = JSON.parse(await readFile(contentPath, 'utf8'));
   const companies = content.slides.s3.timeline.map((item: { company: string }) => item.company);
 
   assert.deepEqual(companies, [
-    'BAZIC ENTERTAINMENT',
-    'CÔNG TY CỔ PHẦN TẬP ĐOÀN BALIOGO',
-    'CÔNG TY CỔ PHẦN GOVI VIỆT NAM',
-    'CÔNG TY CỔ PHẦN CARNOW',
     'CÔNG TY CỔ PHẦN Ô TÔ TMT',
+    'CÔNG TY CỔ PHẦN CARNOW',
+    'CÔNG TY CỔ PHẦN GOVI VIỆT NAM',
+    'CÔNG TY CỔ PHẦN TẬP ĐOÀN BALIOGO',
+    'BAZIC ENTERTAINMENT',
   ]);
 });
 

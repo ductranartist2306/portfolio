@@ -118,13 +118,34 @@
       },
       "timeline": [
         {
-          "company": "BAZIC ENTERTAINMENT",
-          "role": "Leader Team Media",
-          "period": "2021 - 2022",
+          "company": "CÔNG TY CỔ PHẦN Ô TÔ TMT",
+          "role": "Chuyên viên Media / VJ",
+          "period": "2026 - nay",
           "highlights": [
-            "Phụ trách sản xuất cùng đội nhóm các video giới thiệu sản phẩm, clip ngắn theo yêu cầu trên các nền tảng mạng xã hội.",
-            "Quản lý sản xuất - hậu kì, dựng phim cho các video của Công ty.",
-            "Setup thiết bị, trực kỹ thuật các buổi livestream, đào tạo... liên quan đến hoạt động truyền thông marketing."
+            "Quay phim, chụp ảnh, sản xuất hậu kỳ và dựng phim cho các nền tảng mạng xã hội của công ty.",
+            "Xây dựng nội dung và tham gia dẫn video trên các kênh truyền thông của công ty.",
+            "Xây dựng kịch bản, sản xuất và quản lý nội dung bài viết và video trên Facebook, YouTube, TikTok và các nền tảng mạng xã hội khác."
+          ]
+        },
+        {
+          "company": "CÔNG TY CỔ PHẦN CARNOW",
+          "role": "Chuyên viên Media",
+          "period": "2024 - 2025",
+          "highlights": [
+            "Quay phim, chụp ảnh, thiết kế và sản xuất hậu kỳ, dựng phim (âm thanh, hình ảnh, kỹ xảo...) cho các clip quảng cáo, đại lý liên kết.",
+            "Xây dựng kế hoạch, lên ý tưởng, thiết kế và thực hiện hệ thống video của công ty, sản phẩm.",
+            "Kết nối và tạo network với KOC, KOL công ty chuyên về Media.",
+            "Xây dựng nội dung, tham gia dẫn video trên kênh truyền thông của công ty trên các nền tảng mạng xã hội."
+          ]
+        },
+        {
+          "company": "CÔNG TY CỔ PHẦN GOVI VIỆT NAM",
+          "role": "Chuyên viên Media",
+          "period": "2023 - 2024",
+          "highlights": [
+            "Quay phim, chụp ảnh, thiết kế và sản xuất hậu kì, dựng phim (âm thanh, hình ảnh, kỹ xảo...) cho các clip quảng cáo.",
+            "Xây dựng kế hoạch, lên ý tưởng, thiết kế và thực hiện hệ thống video của công ty, sản phẩm.",
+            "Kết nối và tạo network với KOC, KOL công ty chuyên về Media."
           ]
         },
         {
@@ -139,34 +160,13 @@
           ]
         },
         {
-          "company": "CÔNG TY CỔ PHẦN GOVI VIỆT NAM",
-          "role": "Chuyên viên Media",
-          "period": "2023 - 2024",
+          "company": "BAZIC ENTERTAINMENT",
+          "role": "Leader Team Media",
+          "period": "2021 - 2022",
           "highlights": [
-            "Quay phim, chụp ảnh, thiết kế và sản xuất hậu kì, dựng phim (âm thanh, hình ảnh, kỹ xảo...) cho các clip quảng cáo.",
-            "Xây dựng kế hoạch, lên ý tưởng, thiết kế và thực hiện hệ thống video của công ty, sản phẩm.",
-            "Kết nối và tạo network với KOC, KOL công ty chuyên về Media."
-          ]
-        },
-        {
-          "company": "CÔNG TY CỔ PHẦN CARNOW",
-          "role": "Chuyên viên Media",
-          "period": "2024 - 2026",
-          "highlights": [
-            "Quay phim, chụp ảnh, thiết kế và sản xuất hậu kỳ, dựng phim (âm thanh, hình ảnh, kỹ xảo...) cho các clip quảng cáo, đại lý liên kết.",
-            "Xây dựng kế hoạch, lên ý tưởng, thiết kế và thực hiện hệ thống video của công ty, sản phẩm.",
-            "Kết nối và tạo network với KOC, KOL công ty chuyên về Media.",
-            "Xây dựng nội dung, tham gia dẫn video trên kênh truyền thông của công ty trên các nền tảng mạng xã hội."
-          ]
-        },
-        {
-          "company": "CÔNG TY CỔ PHẦN Ô TÔ TMT",
-          "role": "Chuyên viên Media / VJ",
-          "period": "2026 - nay",
-          "highlights": [
-            "Quay phim, chụp ảnh, sản xuất hậu kỳ và dựng phim cho các nền tảng mạng xã hội của công ty.",
-            "Xây dựng nội dung và tham gia dẫn video trên các kênh truyền thông của công ty.",
-            "Xây dựng kịch bản, sản xuất và quản lý nội dung bài viết và video trên Facebook, YouTube, TikTok và các nền tảng mạng xã hội khác."
+            "Phụ trách sản xuất cùng đội nhóm các video giới thiệu sản phẩm, clip ngắn theo yêu cầu trên các nền tảng mạng xã hội.",
+            "Quản lý sản xuất - hậu kì, dựng phim cho các video của Công ty.",
+            "Setup thiết bị, trực kỹ thuật các buổi livestream, đào tạo... liên quan đến hoạt động truyền thông marketing."
           ]
         }
       ]
@@ -416,7 +416,7 @@
             "title": "Toyota Alphard — Luxury Car Review",
             "category": "Video đánh giá xe sang định dạng dọc",
             "description": "Video review dòng MPV hạng sang Toyota Alphard tối ưu cho nền tảng video ngắn. Kịch bản đánh trúng tâm lý tệp khách hàng cao cấp [TODO: nội dung đầy đủ đang chờ từ sheet].",
-            "youtubeUrl": "https://www.youtube.com/embed/3Vh-wNtVoEo",
+            "youtubeUrl": "https://www.youtube.com/embed/zdwWujnzzEU",
             "posterUrl": "./assets/video-poster-portrait.webp",
             "aspectRatio": "9:16",
             "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"

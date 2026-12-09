@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.2.2.0] - 2026-12-09
+
+### Changed
+
+- Show work experience newest-first, from the 2026 TMT role back to the 2021 Bazic role.
+- Correct the CarNow tenure to 2024 - 2025.
+- Replace the Toyota Alphard review with the newly supplied YouTube short.
+
 ## [0.2.1.0] - 2026-12-08
 
 ### Changed

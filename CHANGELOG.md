@@ -9,6 +9,7 @@ All notable changes to this project are documented in this file.
 - Show work experience newest-first, from the 2026 TMT role back to the 2021 Bazic role.
 - Correct the CarNow tenure to 2024 - 2025.
 - Replace the Toyota Alphard review with the newly supplied YouTube short.
+- Carry the supplied TMT eVAN 76 title, role line, and description on that review card.
 - Label the experience reel `VIDEO INTRO` instead of behind-the-scenes footage.
 - Move VJ / Content Creator ahead of Video Quảng Cáo, swapping both slides and their navigation entries.
 

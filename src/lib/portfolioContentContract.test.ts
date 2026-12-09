@@ -95,6 +95,15 @@ test('the third product review uses the supplied TMT E-GREEN copy', () => {
   assert.doesNotMatch(tmtReview.description, /TODO/);
 });
 
+test('the second product review uses the supplied TMT eVAN 76 copy', () => {
+  const evanReview = content.slides.s10.reviewSection.reviews[1];
+
+  assert.equal(evanReview.title, 'TMT eVAN 76 — Automotive Short-form Review');
+  assert.equal(evanReview.category, 'Content Creator, VJ & Video Editor (9:16)');
+  assert.match(evanReview.description, /đánh giá trực diện mẫu van điện TMT eVAN 76/);
+  assert.doesNotMatch(evanReview.description, /TODO/);
+});
+
 test('product reviews are included within the VJ / Content Creator page data', () => {
   assert.equal(content.slides.s10.reviewSection.reviews.length, 3);
   assert.equal(content.navigation.some((item: { label: string }) => item.label === 'Video Review Sản Phẩm'), false);

@@ -19,8 +19,8 @@ test('navigation follows the nine section portfolio order', () => {
       ['Trang Bìa', 0],
       ['Giới Thiệu', 1],
       ['Kinh Nghiệm Làm Việc', 2],
-      ['Video Quảng Cáo', 3],
-      ['VJ / Content Creator', 4],
+      ['VJ / Content Creator', 3],
+      ['Video Quảng Cáo', 4],
       ['Video TVC', 5],
       ['Sự Kiện & Community', 6],
       ['TikTok & Animation', 7],
@@ -36,8 +36,8 @@ test('App composes the nine slides in the declared navigation order', async () =
     '<S1Hero',
     '<S2About',
     '<S3Experience',
-    '<S4Commercials',
     '<S6ContentCreator',
+    '<S4Commercials',
     '<S5Animation',
     '<S8Events',
     '<S6TikTok',
@@ -93,6 +93,15 @@ test('the third product review uses the supplied TMT E-GREEN copy', () => {
   assert.equal(tmtReview.title, 'TMT E-GREEN — Hệ Sinh Thái Trạm Sạc');
   assert.match(tmtReview.description, /giúp giữ chân người xem/);
   assert.doesNotMatch(tmtReview.description, /TODO/);
+});
+
+test('the second product review uses the supplied TMT eVAN 76 copy', () => {
+  const evanReview = content.slides.s10.reviewSection.reviews[1];
+
+  assert.equal(evanReview.title, 'TMT eVAN 76 — Automotive Short-form Review');
+  assert.equal(evanReview.category, 'Content Creator, VJ & Video Editor (9:16)');
+  assert.match(evanReview.description, /đánh giá trực diện mẫu van điện TMT eVAN 76/);
+  assert.doesNotMatch(evanReview.description, /TODO/);
 });
 
 test('product reviews are included within the VJ / Content Creator page data', () => {

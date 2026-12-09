@@ -507,12 +507,12 @@ export function App() {
 
         <div
           ref={(element) => { slidesRef.current[3] = element; }}
-          id="slide-s4"
+          id="slide-s6"
           className="magazine-slide absolute inset-0 h-full w-full"
           style={{ display: currentSlide === 3 ? 'block' : 'none' }}
         >
-          <S4Commercials
-            data={slidesData.s4}
+          <S6ContentCreator
+            data={slidesData.s10}
             isActive={currentSlide === 3}
             reducedMotion={reducedMotion}
           />
@@ -520,12 +520,12 @@ export function App() {
 
         <div
           ref={(element) => { slidesRef.current[4] = element; }}
-          id="slide-s6"
+          id="slide-s4"
           className="magazine-slide absolute inset-0 h-full w-full"
           style={{ display: currentSlide === 4 ? 'block' : 'none' }}
         >
-          <S6ContentCreator
-            data={slidesData.s10}
+          <S4Commercials
+            data={slidesData.s4}
             isActive={currentSlide === 4}
             reducedMotion={reducedMotion}
           />

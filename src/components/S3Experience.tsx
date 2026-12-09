@@ -140,8 +140,8 @@ export const S3Experience: React.FC<S3ExperienceProps> = ({
             className="overflow-hidden rounded-2xl border border-[#00D9FF]/20 bg-[#141B24]"
           >
             <VideoCard
-              title="BEHIND THE SCENES — ON SET"
-              subtitle="Hậu trường quay phim & điều hành sản xuất"
+              title="VIDEO INTRO"
+              subtitle="Video giới thiệu bản thân"
               videoPath={data.media?.behindTheScenes?.path}
               fallbackUrl={data.media?.behindTheScenes?.fallbackVideoUrl}
               youtubeUrl={data.media?.behindTheScenes?.youtubeUrl}

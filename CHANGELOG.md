@@ -9,6 +9,8 @@ All notable changes to this project are documented in this file.
 - Show work experience newest-first, from the 2026 TMT role back to the 2021 Bazic role.
 - Correct the CarNow tenure to 2024 - 2025.
 - Replace the Toyota Alphard review with the newly supplied YouTube short.
+- Label the experience reel `VIDEO INTRO` instead of behind-the-scenes footage.
+- Move VJ / Content Creator ahead of Video Quảng Cáo, swapping both slides and their navigation entries.
 
 ## [0.2.1.0] - 2026-12-08
 
